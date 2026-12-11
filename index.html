@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Gradua: planeje a graduação do primeiro semestre à formatura</title>
+<meta name="description" content="O Gradua é um app de planejamento acadêmico: mostra quando o estudante se forma e o que cursar em cada semestre, pelas regras do curso.">
+<link rel="canonical" href="https://gradua-app.github.io/">
+<meta name="theme-color" content="#285AE9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0F1A3D" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Gradua">
+<meta property="og:title" content="Gradua: planeje a graduação até a formatura">
+<meta property="og:description" content="Quando você se forma e o que cursar em cada semestre, pelas regras do seu curso.">
+<meta property="og:image" content="https://gradua-app.github.io/img/og-gradua-v1.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo do Gradua, a frase Planeje a graduação do primeiro semestre à formatura e a tela de previsão de formatura do app.">
+<meta property="og:url" content="https://gradua-app.github.io/">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" href="img/icone-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="img/icone-192.png">
+<link rel="preload" href="DMSans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"Gradua","url":"https://gradua-app.github.io/","logo":"https://gradua-app.github.io/img/icone-512.png","description":"Startup de tecnologia educacional. App de planejamento acadêmico: previsão de formatura, sugestão de matrícula, notas, faltas, horário, provas e trabalhos pelas regras do curso.","email":"eduardojavor@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Santa Rita do Sapucaí","addressRegion":"MG","addressCountry":"BR"}}
+</script>
+</head>
+<body>
+<a class="pular" href="#conteudo">Ir para o conteúdo</a>
+
+<header class="topo">
+  <a class="marca" href="./" aria-label="Gradua, início">
+    <img src="img/icone-192.png" alt="" width="40" height="40">
+    <span>Gradua</span>
+  </a>
+  <nav aria-label="Seções">
+    <ul>
+      <li><a href="#funcoes">Recursos</a></li>
+      <li><a href="#como">Como funciona</a></li>
+      <li><a href="#instituicoes">Instituições</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="conteudo">
+
+  <section class="abertura" aria-labelledby="titulo">
+    <div class="abertura-texto">
+      <p class="situacao"><span class="selo">Beta</span> Startup de tecnologia educacional</p>
+      <h1 id="titulo">Planeje a graduação do primeiro semestre à formatura</h1>
+      <p class="chamada">O Gradua é um app de planejamento acadêmico para Android e iPhone. Ele mostra quando o estudante se forma e o que cursar em cada semestre, respeitando os pré-requisitos e o limite de créditos do curso. Notas, faltas, horário, provas e trabalhos ficam no mesmo app.</p>
+      <div class="acoes">
+        <a class="botao" href="mailto:eduardojavor@gmail.com?subject=Gradua">Fale conosco</a>
+        <a class="botao secundario" href="#funcoes">Ver o que o Gradua faz</a>
+      </div>
+    </div>
+    <figure class="abertura-tela">
+      <img src="img/tela-jornada.jpg" alt="Tela Jornada do app: disciplinas do último semestre previsto e o cartão Formatura 2029/1." width="680" height="1158">
+    </figure>
+
+    <figure class="trilha">
+      <ol aria-label="Exemplo de previsão de formatura">
+        <li class="atual"><span class="ponto" aria-hidden="true"></span><span class="periodo">2026/2</span><span class="nota">semestre atual</span></li>
+        <li><span class="ponto" aria-hidden="true"></span><span class="periodo">2027/1</span></li>
+        <li><span class="ponto" aria-hidden="true"></span><span class="periodo">2027/2</span></li>
+        <li><span class="ponto" aria-hidden="true"></span><span class="periodo">2028/1</span></li>
+        <li><span class="ponto" aria-hidden="true"></span><span class="periodo">2028/2</span></li>
+        <li class="formatura"><span class="ponto" aria-hidden="true"></span><span class="periodo"><span class="rotulo">Formatura</span> 2029/1</span></li>
+      </ol>
+      <figcaption>Exemplo de previsão de formatura. A previsão é atualizada sempre que uma disciplina é aprovada, reprovada ou trocada.</figcaption>
+    </figure>
+  </section>
+
+  <section class="bloco problema" aria-labelledby="problema">
+    <div>
+      <h2 id="problema">Planejar o curso exige cruzar muitas regras</h2>
+      <p>Cada curso tem a sua grade, com pré-requisitos, limite de créditos por semestre, regras de nota e frequência mínima. Uma escolha errada na matrícula pode atrasar várias disciplinas e adiar a formatura.</p>
+      <p>Essas regras estão espalhadas pelo portal acadêmico, pelos planos de ensino, pelo regulamento e pelo calendário.</p>
+    </div>
+    <aside class="ficha" aria-labelledby="ficha-titulo">
+      <p class="ficha-titulo" id="ficha-titulo">Exemplo: Engenharia de Software (Inatel), um dos cursos do Gradua</p>
+      <dl>
+        <div><dt>65</dt><dd>disciplinas e atividades obrigatórias</dd></div>
+        <div><dt>200</dt><dd>créditos no total</dd></div>
+        <div><dt>127</dt><dd>requisitos entre disciplinas (cursar antes ou junto)</dd></div>
+        <div><dt>27</dt><dd>créditos por semestre, no máximo</dd></div>
+      </dl>
+    </aside>
+  </section>
+
+  <section class="bloco" id="funcoes" aria-labelledby="titulo-funcoes">
+    <h2 id="titulo-funcoes">O que o Gradua faz</h2>
+    <div class="funcao">
+      <img src="img/tela-previsao.jpg" alt="Tela Início do app: aviso Atenção às notas dizendo que, se reprovar em E08, a formatura continua em 2029/1." width="720" height="612" loading="lazy">
+      <div>
+        <h3>Previsão de formatura</h3>
+        <p>Monta os semestres até a formatura, respeitando os pré-requisitos e o limite de créditos. Se uma nota fica abaixo do mínimo, mostra se a reprovação muda a data de formatura.</p>
+      </div>
+    </div>
+    <div class="funcao">
+      <img src="img/tela-matricula.jpg" alt="Tela Matrícula do app: sugestão de disciplinas para 2027/1, com 26 de 27 créditos e o que cada disciplina libera." width="720" height="868" loading="lazy">
+      <div>
+        <h3>Sugestão de matrícula</h3>
+        <p>Sugere primeiro as disciplinas que são pré-requisito de outras e mostra quais cada uma libera. O estudante salva planos diferentes e compara.</p>
+      </div>
+    </div>
+    <div class="funcao">
+      <img src="img/tela-grade.jpg" alt="Tela Grade do app: legenda com Aprovada, Reprovada por nota, Cursando, Liberada e Bloqueada, e as disciplinas do 1º período." width="720" height="825" loading="lazy">
+      <div>
+        <h3>Grade do curso</h3>
+        <p>Mostra a situação de cada disciplina: aprovada, cursando, liberada ou bloqueada. Nas bloqueadas, indica o que falta cursar antes.</p>
+      </div>
+    </div>
+    <div class="funcao">
+      <img src="img/tela-horario.jpg" alt="Tela Horário do app: cartão Presença de hoje e o quadro da semana com as aulas." width="720" height="1089" loading="lazy">
+      <div>
+        <h3>Horário e presença</h3>
+        <p>Mostra o quadro semanal de aulas, com lembrete antes de cada aula e registro de presença.</p>
+      </div>
+    </div>
+    <h3 class="tambem">Também no Gradua</h3>
+    <ul class="lista">
+      <li>Notas calculadas pela regra da instituição, com a nota necessária para a aprovação.</li>
+      <li>Controle de faltas, com quantas ainda cabem no limite de frequência.</li>
+      <li>Provas e trabalhos com datas e lembretes.</li>
+      <li>Avisos dos prazos do calendário acadêmico, como matrícula, troca de turma e trancamento.</li>
+    </ul>
+  </section>
+
+  <section class="bloco" id="como" aria-labelledby="titulo-como">
+    <h2 id="titulo-como">Como o Gradua funciona</h2>
+    <div class="colunas">
+      <div>
+        <h3>Regras de cada curso</h3>
+        <p>Cadastramos cada curso a partir dos documentos públicos da instituição: grade, quadro de requisitos, ementas, projeto pedagógico e regulamento.</p>
+      </div>
+      <div>
+        <h3>Dados no celular do estudante</h3>
+        <p>O app funciona sem conta e sem login, e nenhum servidor guarda os dados do estudante.</p>
+      </div>
+      <div>
+        <h3>Cálculos conferidos por testes</h3>
+        <p>As regras de cálculo são as mesmas no Android e no iPhone e são conferidas por mais de 500 testes automatizados.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="bloco" id="situacao" aria-labelledby="titulo-situacao">
+    <h2 id="titulo-situacao">Em testes Beta</h2>
+    <p>O Gradua está em fase de testes Beta, no Android e no iPhone. Começamos pelos cursos do Inatel, em Santa Rita do Sapucaí (MG): são 7 engenharias, com 26 currículos.</p>
+    <p>Estudantes usam o app nos testes e relatam o que encontram. Esse retorno orienta cada nova versão.</p>
+    <p>Próximos passos: um piloto formal e a expansão para outros cursos e instituições de ensino superior.</p>
+  </section>
+
+  <section class="bloco destaque" id="instituicoes" aria-labelledby="titulo-instituicoes">
+    <h2 id="titulo-instituicoes">Para instituições de ensino</h2>
+    <p>O modelo que estudamos é gratuito para o estudante e pago pela instituição. O objetivo é apoiar o planejamento dos estudantes e diminuir as dúvidas que se repetem a cada matrícula.</p>
+    <p>Para incluir um curso, bastam os documentos que a instituição já publica.</p>
+    <a class="botao" href="mailto:eduardojavor@gmail.com?subject=Gradua%20para%20institui%C3%A7%C3%B5es">Conversar sobre um piloto</a>
+  </section>
+
+  <section class="bloco contato" id="contato" aria-labelledby="titulo-contato">
+    <h2 id="titulo-contato">Contato</h2>
+    <p>Estudantes, instituições de ensino, investidores e parceiros podem escrever para <a href="mailto:eduardojavor@gmail.com">eduardojavor@gmail.com</a>.</p>
+    <a class="botao" href="mailto:eduardojavor@gmail.com?subject=Gradua">Fale conosco</a>
+  </section>
+
+</main>
+
+<footer class="rodape">
+  <div>
+    <p>© 2026 Gradua. Santa Rita do Sapucaí (MG).</p>
+    <p>Privacidade: este site não usa cookies nem formulários. A hospedagem (GitHub Pages) registra o endereço IP de quem visita, por segurança.</p>
+  </div>
+</footer>
+</body>
+</html>
